@@ -1,0 +1,170 @@
+{
+  "n_cycles": 2205,
+  "n_features": 275,
+  "components": {
+    "cooler": {
+      "classes": {
+        "3": "close to total failure",
+        "20": "reduced efficiency",
+        "100": "full efficiency"
+      },
+      "class_counts": {
+        "3": 732,
+        "20": 732,
+        "100": 741
+      },
+      "random_forest": {
+        "stratified_macro_f1": 0.9982,
+        "blocked_macro_f1": 0.8414,
+        "segment_macro_f1": 0.9923
+      },
+      "xgboost": {
+        "stratified_macro_f1": 0.9986,
+        "blocked_macro_f1": 0.8282,
+        "segment_macro_f1": 0.9169
+      },
+      "sensor_group_ablation_segment_f1_rf": {
+        "pressure": 0.8581,
+        "motor_power": 0.8854,
+        "flow": 0.8411,
+        "temperature": 0.8757,
+        "vibration": 0.9291,
+        "virtual (CE, CP, SE)": 0.9986
+      },
+      "top_features": {
+        "CE_seg3": 0.0533,
+        "CP_seg4": 0.0489,
+        "CE_mean": 0.0453,
+        "CE_seg2": 0.0402,
+        "CE_min": 0.0386,
+        "CE_seg4": 0.0338,
+        "CE_max": 0.0338,
+        "CP_seg3": 0.0322
+      }
+    },
+    "valve": {
+      "classes": {
+        "73": "close to total failure",
+        "80": "severe lag",
+        "90": "small lag",
+        "100": "optimal"
+      },
+      "class_counts": {
+        "73": 360,
+        "80": 360,
+        "90": 360,
+        "100": 1125
+      },
+      "random_forest": {
+        "stratified_macro_f1": 0.9958,
+        "blocked_macro_f1": 0.9894,
+        "segment_macro_f1": 0.9961
+      },
+      "xgboost": {
+        "stratified_macro_f1": 0.9977,
+        "blocked_macro_f1": 0.9836,
+        "segment_macro_f1": 0.9912
+      },
+      "sensor_group_ablation_segment_f1_rf": {
+        "pressure": 0.9963,
+        "motor_power": 0.5906,
+        "flow": 0.894,
+        "temperature": 0.2841,
+        "vibration": 0.2742,
+        "virtual (CE, CP, SE)": 0.7523
+      },
+      "top_features": {
+        "PS2_skew": 0.1061,
+        "PS2_seg0": 0.1043,
+        "PS2_kurt": 0.0926,
+        "FS1_seg0": 0.064,
+        "PS3_seg0": 0.0619,
+        "SE_seg0": 0.0483,
+        "SE_kurt": 0.0365,
+        "SE_skew": 0.0326
+      }
+    },
+    "pump_leak": {
+      "classes": {
+        "0": "no leakage",
+        "1": "weak leakage",
+        "2": "severe leakage"
+      },
+      "class_counts": {
+        "0": 1221,
+        "1": 492,
+        "2": 492
+      },
+      "random_forest": {
+        "stratified_macro_f1": 0.9975,
+        "blocked_macro_f1": 0.9372,
+        "segment_macro_f1": 0.9692
+      },
+      "xgboost": {
+        "stratified_macro_f1": 0.9984,
+        "blocked_macro_f1": 0.9578,
+        "segment_macro_f1": 0.9634
+      },
+      "sensor_group_ablation_segment_f1_rf": {
+        "pressure": 0.7646,
+        "motor_power": 0.7602,
+        "flow": 0.9549,
+        "temperature": 0.4499,
+        "vibration": 0.5204,
+        "virtual (CE, CP, SE)": 0.9848
+      },
+      "top_features": {
+        "FS1_seg5": 0.0734,
+        "SE_seg3": 0.0659,
+        "SE_seg4": 0.0639,
+        "FS1_seg2": 0.0582,
+        "SE_seg2": 0.0572,
+        "FS1_seg4": 0.0555,
+        "SE_seg5": 0.0555,
+        "FS1_seg3": 0.0542
+      }
+    },
+    "accumulator": {
+      "classes": {
+        "90": "close to total failure",
+        "100": "severely reduced",
+        "115": "slightly reduced",
+        "130": "optimal"
+      },
+      "class_counts": {
+        "90": 808,
+        "100": 399,
+        "115": 399,
+        "130": 599
+      },
+      "random_forest": {
+        "stratified_macro_f1": 0.9894,
+        "blocked_macro_f1": 0.1519,
+        "segment_macro_f1": 0.0888
+      },
+      "xgboost": {
+        "stratified_macro_f1": 0.9908,
+        "blocked_macro_f1": 0.2241,
+        "segment_macro_f1": 0.0932
+      },
+      "sensor_group_ablation_segment_f1_rf": {
+        "pressure": 0.0999,
+        "motor_power": 0.0747,
+        "flow": 0.0961,
+        "temperature": 0.0898,
+        "vibration": 0.1256,
+        "virtual (CE, CP, SE)": 0.0894
+      },
+      "top_features": {
+        "PS1_band1": 0.0572,
+        "PS1_band0": 0.0382,
+        "FS1_skew": 0.0247,
+        "PS1_band3": 0.0218,
+        "PS3_seg0": 0.0217,
+        "PS1_band2": 0.021,
+        "FS1_kurt": 0.0179,
+        "SE_seg2": 0.0176
+      }
+    }
+  }
+}
